@@ -30,3 +30,6 @@ submission/              # completed evidence index
 outputs/sector_summary.csv: year,sector_code,eligible_employers,median_reported_median_gap_pct,matched_count; outputs/employer_comparison.csv: employer_id,reported_gap_pct,benchmark_pct,gap_pp,female_top_pct,female_lower_pct; outputs/matched_change.csv and charts.
 
 Use clear relative paths and preserve data licensing. Add files as you implement; placeholders are not completed work.
+
+
+The master also contains `project/PRACTICAL_WALKTHROUGH.md`, the recommended implementation pathway.

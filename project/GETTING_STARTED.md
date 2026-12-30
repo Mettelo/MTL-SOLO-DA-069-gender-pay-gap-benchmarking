@@ -13,6 +13,30 @@ Read [README](../README.md), [business case](BUSINESS_CONTEXT.md) and [brief](PR
 
 Open actual files, compare headers to publisher notes, record grain/units and observed row counts in [source manifest](../data/metadata/SOURCE_MANIFEST.md). **Checkpoint:** Open latest CSV, inspect one employer and identify exact employer identifier, SIC list, sign convention and quartile values.
 
+### Direct access and exact file selection
+
+- **[2025–26 employer reporting CSV](https://gender-pay-gap.service.gov.uk/viewing/download-data/2025)** — Completed reporting year.
+- **[2024–25 employer reporting CSV](https://gender-pay-gap.service.gov.uk/viewing/download-data/2024)** — Prior completed reporting year.
+- **[Publisher column glossary](https://gender-pay-gap.service.gov.uk/Viewing/download)** — Use EmployerId, SicCodes, DiffMedianHourlyPercent and female quartile proportions; omit names of signatories and addresses.
+
+The direct file URLs above are publisher-listed links; some binary endpoints cannot be opened by the review crawler. If a link changes or a download fails, use the original publisher landing page and the indicated release/file name (do not silently substitute a different vintage). Record actual download, hash and licence. For interactive geographic downloads use the named catalogue or exact title; no raw data is bundled.
+
+## Practical tool instructions
+
+### Recommended starting choice
+Default: select one documented SIC prefix with at least 20 eligible employers if available (e.g. SIC 62, computer programming/consultancy); select one employer with two valid releases from that peer set.
+
+### First five practical steps
+1. Download both CSVs. Install `pip install pandas matplotlib` or use Excel Power Query. Inspect columns with `pd.read_csv(path,nrows=5)`. Keep EmployerId, employer name for selected public employer only, SicCodes, DiffMedianHourlyPercent, FemaleTopQuartile and FemaleLowerQuartile. Confirm sign convention; do not copy signatory/address fields.
+2. Parse SIC into separate exact codes using observed separators, match chosen prefix to individual codes, not substring across an entire string. Preserve a single employer/year if multiple codes match. Profile blank/duplicate IDs and conflicting values, no silent deduplication. Choose an employer present in both eligible years; freeze scope.
+3. Compute latest peer median of employers' reported median hourly gaps (including selected employer by default, explicitly state); report denominator and excluded gaps. Compute selected employer gap minus benchmark in percentage points. Join eligible years on EmployerId (one-to-one); compute within-employer changes then their median. Do not treat cross-sectional average as worker-weighted.
+4. Create distribution plot of latest peer gaps, two-year chosen employer vs comparable peer benchmark chart, and top/lower quartile chart. Independently calculate five source values and median. Preserve null values, avoid group counts with misleading denominators.
+5. Export aggregate/selected employer outputs, three findings, two next actions; no causal or legal equal-pay inference. If fewer than 20 eligible peers, report small sample or predeclare another prefix before analysis.
+
+**Stop-and-check:** One real EmployerId appears in both reporting years; SIC inclusion and positive/negative pay-gap meanings are documented.
+
+[Dedicated walkthrough](PRACTICAL_WALKTHROUGH.md).
+
 ## Day 1–2 — Discovery
 
 Pick one SIC code/prefix and selected employer using public reporting; handle multi-code membership once per employer and define latest cohort. Validate duplicates, missing and ranges for quartile percentages (gap may be negative; not bounded as proportions).
