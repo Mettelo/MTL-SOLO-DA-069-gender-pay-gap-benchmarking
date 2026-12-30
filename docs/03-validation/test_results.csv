@@ -1,0 +1,6 @@
+test_id,test_name,procedure,expected,actual,status,evidence_path,remediation_retest
+"T1","Sector selection","Verify five SIC memberships, multi-code deduplication.","One row per employer/year; membership traceable.","","NOT RUN","",""
+"T2","Sign and null","Inspect positive/negative gaps and blank values; quartile bounds.","Correct sign; missing not 0; invalid quartile flagged.","","NOT RUN","",""
+"T3","Cohort join","Audit EmployerId intersection and exclusions.","No duplicated matched employers; count reconciles.","","NOT RUN","",""
+"T4","Metric audit","Independently reproduce five values and median.","Exact to source precision; no weighting claim.","","NOT RUN","",""
+"T5","Rerun","Execute original workflow again.","Same membership, stats, charts.","","NOT RUN","",""
