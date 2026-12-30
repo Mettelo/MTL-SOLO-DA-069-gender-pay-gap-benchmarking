@@ -14,6 +14,13 @@ You will deliver a focused, reproducible prototype or analysis, not a production
 
 ## 2. Start here: get the data
 
+**Download first:** [Data download and access guide](data/DOWNLOAD_GUIDE.md) — direct file links, alternate publisher routes, exact file choices, large-file handling and first data check.
+
+- [2025 gender pay gap CSV](https://gender-pay-gap.service.gov.uk/viewing/download-data/2025)
+- [2024 gender pay gap CSV](https://gender-pay-gap.service.gov.uk/viewing/download-data/2024)
+
+
+
 1. **[UK gender pay gap reporting CSV](https://gender-pay-gap.service.gov.uk/Viewing/download)** — Choose 2025 to 2026 (4.22 MB) and 2024 to 2025 (4.26 MB). Read glossary on page including EmployerId, SicCodes, DiffMedianHourlyPercent and FemaleTopQuartile. Use only required public employer data; omit signatories and addresses.
    - Rights: OGL listed at https://www.data.gov.uk/dataset/54219db1-dd98-49d9-a383-a5978bb0aeb9/gender-pay-gap ; credit source; avoid personal data and third-party fields.
 

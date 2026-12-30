@@ -1,5 +1,10 @@
 # Deliverables — MTL-SOLO-DA-069
 
+## Mandatory data readiness gate (part of acquisition/discovery deliverable)
+
+Before analysis, include the actual file name(s), source URL/edition, access date, byte size/hash, field mapping, five-row/cell inspection and scope/filter counts in `data/metadata/SOURCE_MANIFEST.md`. Demonstrate the approved source was opened and the required fields exist. Follow [download and access guide](../data/DOWNLOAD_GUIDE.md). If blocked, log the URL, problem and attempted equivalent route and obtain reviewer approval before using a different dataset. No screenshot-only deliverable or fabricated result.
+
+
 - **D1 — Discovery and governance:** scope and source manifest, peer eligibility rules
 - **D2 — Implementation:** analysis/pay_gap.py or notebook/Power Query with repeatable transformations
 - **D3 — Measured results:** outputs/sector_summary.csv, employer_comparison.csv, matched_change.csv and charts
